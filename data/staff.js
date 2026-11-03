@@ -5,7 +5,7 @@ export const staffMembers = [
     role: "Founder & CEO",
     image: "/staff/imtiazkhan.png",
     bio: "Leads product vision and strategic partnerships for customer experience transformation.",
-    externalUrl: "https://www.meetimtiaz.co.uk",
+    externalUrl: "https://imtiaz-portfolio-nu.vercel.app/",
     expertise: ["Product Strategy", "B2B SaaS", "Leadership"],
   },
   {
