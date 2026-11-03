@@ -18,56 +18,56 @@ export const features = [
   {
     icon: FiZap,
     title: "Shop - Products",
-    href: "/products",
+    href: "/",
     description:
       "Experience exceptional support in finding products and services with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
   {
     icon: FiZap,
     title: "Property Management - Real Estate",
-    href: "/realestate",
+    href: "/",
     description:
       "Experience exceptional support in property management and real estate with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
   {
     icon: FiZap,
     title: "Transportation - Logistics",
-    href: "/logistics",
+    href: "/",
     description:
       "Experience exceptional support in transportation and logistics with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
   {
     icon: FiActivity,
     title: "HandiCraft - Artisans",
-    href: "/handicrafts",
+    href: "/",
     description:
       "Empower your handicraft business with our tailored support solutions, designed to help artisans connect with customers, manage orders, and grow their brand effectively.",
   },
   {
     icon: FiZap,
     title: "Resturents - Food Delivery",
-    href: "/restaurants",
+    href: "/",
     description:
       "Experience exceptional support in restaurants and food delivery with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
   {
     icon: FiZap,
     title: "Visitor - Travel Guide",
-    href: "/visitors",
+    href: "/",
     description:
       "Experience exceptional support as a visitor or customer with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
   {
     icon: FiZap,
     title: "Medical - Hospitals and Healthcare",
-    href: "/healthcare",
+    href: "/",
     description:
       "Experience exceptional support in medical and healthcare with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
   {
     icon: FiZap,
     title: "Council- NADRA - PASSPORT and Municipality",
-    href: "/municipality",
+    href: "/",
     description:
       "Experience exceptional support in council and municipality services with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
@@ -75,14 +75,14 @@ export const features = [
   {
     icon: FiLayers,
     title: "Learn Online - E-Learning",
-    href: "/elearning",
+    href: "/",
     description:
       "Access a wide range of online courses and learning resources to enhance your skills and knowledge from the comfort of your home.",
   },
   {
     icon: FiShield,
     title: "Bookstore - Library",
-    href: "/bookstores",
+    href: "/",
     description:
       "Enhance your bookstore or library's customer service with our support system, designed to help you manage inquiries, track inventory, and provide a seamless experience for your patrons.",
   },
@@ -90,7 +90,7 @@ export const features = [
   {
     icon: FiZap,
     title: "Jobs - Recruitment",
-    href: "/jobs",
+    href: "/",
     description:
       "Experience exceptional support in jobs and recruitment with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
@@ -98,7 +98,7 @@ export const features = [
   {
     icon: FiZap,
     title: "Other Businesses",
-    href: "/businesses",
+    href: "/",
     description:
       "Experience exceptional support in other businesses with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
