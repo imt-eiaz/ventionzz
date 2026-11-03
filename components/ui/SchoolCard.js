@@ -1,8 +1,15 @@
-import { FiMapPin, FiUsers, FiCalendar, FiMail, FiGlobe } from "react-icons/fi";
+import {
+  FiMapPin,
+  FiUsers,
+  FiCalendar,
+  FiMail,
+  FiGlobe,
+  FiExternalLink,
+} from "react-icons/fi";
 
 export default function SchoolCard({ school }) {
-  const cardContent = (
-    <article className="rounded-2xl border border-slate-200/70 bg-white p-6 shadow-[0_20px_55px_-30px_rgba(15,23,42,0.35)] transition hover:-translate-y-1 hover:shadow-[0_25px_60px_-25px_rgba(15,23,42,0.45)] cursor-pointer">
+  return (
+    <article className="rounded-2xl border border-slate-200/70 bg-white p-6 shadow-[0_20px_55px_-30px_rgba(15,23,42,0.35)] transition hover:-translate-y-1 hover:shadow-[0_25px_60px_-25px_rgba(15,23,42,0.45)]">
       <div className="flex items-start justify-between">
         <div className="flex-1">
           <h3 className="text-lg font-semibold text-slate-900">
@@ -52,21 +59,19 @@ export default function SchoolCard({ school }) {
           </a>
         </div>
       </div>
+
+      {school.link && (
+        <a
+          href={school.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 inline-flex items-center gap-2 font-medium text-(--brand) hover:underline"
+        >
+          Visit school
+          <FiExternalLink size={16} aria-hidden="true" />
+        </a>
+      )}
+
     </article>
   );
-
-  if (school.link) {
-    return (
-      <a
-        href={school.link}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="block"
-      >
-        {cardContent}
-      </a>
-    );
-  }
-
-  return cardContent;
 }

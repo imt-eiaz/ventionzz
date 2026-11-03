@@ -45,7 +45,7 @@ export default function SchoolsPage() {
 
           <SectionHeading
             eyebrow="Educational Institutions"
-            title="Schools & Institutes in Swat"
+            title="List of 1000+ Schools & Institutes in Swat"
             description="Browse through registered schools and educational institutes that are transforming their student and parent support experience with Ventionz."
           />
 
@@ -68,8 +68,8 @@ export default function SchoolsPage() {
               Is Your School Not Listed?
             </h2>
             <p className="mt-3 text-slate-600">
-              Register your educational institution with Ventionz today and start
-              managing student and parent inquiries more efficiently.
+              Register your educational institution with Ventionz today and
+              start managing student and parent inquiries more efficiently.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center sm:gap-4">
               <Link
