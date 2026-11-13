@@ -92,10 +92,10 @@ export default function HomePage() {
                 <h3 className="mt-2 text-2xl font-bold">Businesses</h3>
                 <div className="mt-6 grid gap-3 sm:grid-cols-2">
                   {[
-                    ["Schools", "9"],
-                    ["Shops", "34"],
-                    ["Instituts", "4"],
-                    ["Handicrafts", "7"],
+                    ["Schools", "1,013"],
+                    ["Doctors", "432"],
+                    ["Shops", "1,245"],
+                    ["Properties", "2,256"],
                   ].map(([label, value]) => (
                     <div
                       key={label}

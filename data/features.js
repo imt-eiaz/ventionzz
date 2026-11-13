@@ -17,6 +17,13 @@ export const features = [
   },
   {
     icon: FiZap,
+    title: "Medical - Hospitals and Healthcare",
+    href: "/doctors",
+    description:
+      "Experience exceptional support in medical and healthcare with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
+  },
+  {
+    icon: FiZap,
     title: "Shop - Products",
     href: "/",
     description:
@@ -57,13 +64,7 @@ export const features = [
     description:
       "Experience exceptional support as a visitor or customer with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
   },
-  {
-    icon: FiZap,
-    title: "Medical - Hospitals and Healthcare",
-    href: "/",
-    description:
-      "Experience exceptional support in medical and healthcare with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
-  },
+
   {
     icon: FiZap,
     title: "Council- NADRA - PASSPORT and Municipality",
