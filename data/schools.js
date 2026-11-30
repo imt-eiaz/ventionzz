@@ -8,7 +8,7 @@ export const schools = [
     founded: "2019",
     contact: "director@bestschool.edu.pk",
     website: "www.bestschool.edu.pk/",
-    link: "http://54.145.209.99/",
+    link: "http://100.52.74.79/",
   },
   {
     id: 2,
