@@ -24,6 +24,20 @@ export const features = [
   },
   {
     icon: FiZap,
+    title: "Resturents - Food Delivery",
+    href: "/resturents",
+    description:
+      "Experience exceptional support in restaurants and food delivery with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
+  },
+  {
+    icon: FiZap,
+    title: "Hotels - Hospitality",
+    href: "/hotels",
+    description:
+      "Experience exceptional support in hotels and hospitality with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
+  },
+  {
+    icon: FiZap,
     title: "Shop - Products",
     href: "/",
     description:
@@ -50,13 +64,7 @@ export const features = [
     description:
       "Empower your handicraft business with our tailored support solutions, designed to help artisans connect with customers, manage orders, and grow their brand effectively.",
   },
-  {
-    icon: FiZap,
-    title: "Resturents - Food Delivery",
-    href: "/",
-    description:
-      "Experience exceptional support in restaurants and food delivery with our user-friendly system, designed to provide quick and efficient assistance for all your needs.",
-  },
+  
   {
     icon: FiZap,
     title: "Visitor - Travel Guide",

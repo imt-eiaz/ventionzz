@@ -1,0 +1,9 @@
+Can you make another page like doctors.js for resturents and make the necessories field from website : https://barswat.com/hotels
+
+Can you do the following
+
+1. Make resturents.js file fill with all the hotels information
+2. Can you make another page for ressturent and attached with title:
+ title: "Hotels - Hospitality",
+    href: "/hotels",
+3. Can you maintain all the feature in doctors.js page same for hotals.js and keep the webiste design etc.
