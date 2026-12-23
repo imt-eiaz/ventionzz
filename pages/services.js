@@ -35,18 +35,7 @@ export default function ServicesPage() {
             ))}
           </div>
 
-          <section className="mt-16">
-            <SectionHeading
-              eyebrow="Business Types"
-              title="Purpose-built for every stage"
-              description="Explore tailored workflows and recommendations for your business model."
-            />
-            <div className="mt-8 grid gap-6 md:grid-cols-3">
-              {businessTypes.map((item) => (
-                <BusinessCard key={item.slug} item={item} />
-              ))}
-            </div>
-          </section>
+         
         </main>
       </SiteLayout>
     </>
