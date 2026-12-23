@@ -3,7 +3,7 @@ import { FaFacebook, FaYoutube, FaTiktok } from "react-icons/fa";
 
 const footerLinks = [
   { label: "Home", href: "/" },
-  { label: "Meet Staff", href: "/staff" },
+  //{ label: "Meet Staff", href: "/staff" },
   { label: "Privacy", href: "/privacy" },
   { label: "Contact", href: "/contact" },
 ];
