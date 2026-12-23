@@ -119,7 +119,7 @@ export default function ResturentsPage() {
           </div>
 
           <h1 className="mt-8 text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
-            {resturents.length.toLocaleString()} Restaurant &amp; Food Directory
+            {resturents.length.toLocaleString()} - Restaurant &amp; Food Directory
           </h1>
 
           <div className="mt-4">

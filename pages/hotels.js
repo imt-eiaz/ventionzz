@@ -115,7 +115,7 @@ export default function HotelsPage() {
           </div>
 
           <h1 className="mt-8 text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
-            {hotels.length.toLocaleString()} Hotels &amp; Stays Directory
+            {hotels.length.toLocaleString()} - Hotels &amp; Stays Directory
           </h1>
 
           <div className="mt-4">

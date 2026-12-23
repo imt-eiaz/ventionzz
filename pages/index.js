@@ -94,8 +94,8 @@ export default function HomePage() {
                   {[
                     ["Schools", "1,013"],
                     ["Doctors", "432"],
-                    ["Shops", "1,245"],
-                    ["Properties", "2,256"],
+                    ["Restaurant", "121"],
+                    ["Hotels", "140"],
                   ].map(([label, value]) => (
                     <div
                       key={label}
