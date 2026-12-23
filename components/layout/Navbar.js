@@ -58,7 +58,7 @@ export default function Navbar() {
           })}
         </nav>
 
-        <div className="flex items-center gap-3">
+       /* <div className="flex items-center gap-3">
           <Link
             href="login/"
             className="hidden text-sm font-medium text-slate-600 hover:text-slate-900 md:inline-block"
@@ -71,7 +71,7 @@ export default function Navbar() {
           >
             Get Started
           </PrimaryButton>
-        </div>
+        </div> */
       </div>
     </header>
   );
