@@ -69,7 +69,7 @@ export default function Navbar() {
             href="signup/"
             className="px-5 py-2.5 text-xs md:text-sm"
           >
-            Get Started
+            Get Started N
           </PrimaryButton>
         </div> 
       </div>
