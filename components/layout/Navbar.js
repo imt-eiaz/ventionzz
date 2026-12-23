@@ -36,7 +36,7 @@ export default function Navbar() {
             height={48}
             className="hidden h-9 w-auto rounded-xl md:block"
           />
-          Ventionz
+          VentionZ
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex">
