@@ -58,20 +58,20 @@ export default function Navbar() {
           })}
         </nav>
 
-       /* <div className="flex items-center gap-3">
-          <Link
-            href="login/"
-            className="hidden text-sm font-medium text-slate-600 hover:text-slate-900 md:inline-block"
-          >
-            Login
-          </Link>
-          <PrimaryButton
-            href="signup/"
-            className="px-5 py-2.5 text-xs md:text-sm"
-          >
-            Get Started
-          </PrimaryButton>
-        </div> */
+        // <div className="flex items-center gap-3">
+        //   <Link
+        //     href="login/"
+        //     className="hidden text-sm font-medium text-slate-600 hover:text-slate-900 md:inline-block"
+        //   >
+        //     Login
+        //   </Link>
+        //   <PrimaryButton
+        //     href="signup/"
+        //     className="px-5 py-2.5 text-xs md:text-sm"
+        //   >
+        //     Get Started
+        //   </PrimaryButton>
+        // </div> 
       </div>
     </header>
   );
